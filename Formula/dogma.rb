@@ -1,13 +1,13 @@
 class Dogma < Formula
   desc "Bridges secrets from vault backends and infrastructure outputs into sops-encrypted files deployed to NixOS machines"
   homepage "https://github.com/x71c9/dogma"
-  version "3.4.2"
-  url "https://github.com/x71c9/dogma/releases/download/v3.4.2/dogma-x86_64-apple-darwin.tar.gz"
-  sha256 "59f660cfc8aec858514ed8b53b1e063f75f0a6f24ada89d6c6ee136ff1379def"
+  version "3.5.0"
+  url "https://github.com/x71c9/dogma/releases/download/v3.5.0/dogma-x86_64-apple-darwin.tar.gz"
+  sha256 "7ac5c02b693906dc00eda9b8c6be96bfc4a2f128765d82d19f775e8de6cdfc26"
 
   if Hardware::CPU.arm?
-    url "https://github.com/x71c9/dogma/releases/download/v3.4.2/dogma-aarch64-apple-darwin.tar.gz"
-    sha256 "ea50c34522aaf2fa037a6116e7024a7631d0c0ca7abf992645cf0be64d6c40bb"
+    url "https://github.com/x71c9/dogma/releases/download/v3.5.0/dogma-aarch64-apple-darwin.tar.gz"
+    sha256 "baca47edd459e90f2d25a8a5cbaa218c63cef12ff0a8418d5fa8655bb29188a5"
   end
 
   def install
