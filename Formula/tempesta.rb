@@ -1,13 +1,13 @@
 class Tempesta < Formula
   desc "The fastest and lightest bookmark manager CLI written in Rust"
   homepage "https://github.com/x71c9/tempesta"
-  version "0.4.6"
-  url "https://github.com/x71c9/tempesta/releases/download/v0.4.6/tempesta-x86_64-apple-darwin.tar.gz"
-  sha256 "50370848face5aac07c980ee987ae14b04c139114508bf1b5e59126c461a6a04"
+  version "0.5.0"
+  url "https://github.com/x71c9/tempesta/releases/download/v0.5.0/tempesta-x86_64-apple-darwin.tar.gz"
+  sha256 "b3022280c1ab105359062af0c9e35512af6adf7bb32a9276176294e090aec04f"
 
   if Hardware::CPU.arm?
-    url "https://github.com/x71c9/tempesta/releases/download/v0.4.6/tempesta-aarch64-apple-darwin.tar.gz"
-    sha256 "3fda0dc59ffdc9b5722e0a4e1c2b157935f1e8d7fc8ea4195feec1ba407b37bd"
+    url "https://github.com/x71c9/tempesta/releases/download/v0.5.0/tempesta-aarch64-apple-darwin.tar.gz"
+    sha256 "f4eddb5b53b7e0d1ff75bdacbab01f43a07ff6d74259bdac3622488feb421f80"
   end
 
   def install
